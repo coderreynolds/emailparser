@@ -1,0 +1,20 @@
+EmailParser v0.1.0
+
+Installation instructions:
+--------------------------
+
+1. Install Python 3.8+ if not already installed.
+
+2. Open a terminal (CMD or PowerShell) and run:
+
+   pip install --user dist/emailparser-0.1.0-py3-none-any.whl
+
+3. Verify install with:
+
+   emailparser --help
+
+License Key:
+------------
+You must provide a valid Gumroad license key to unlock full features:
+
+   emailparser your_email.eml --output result.csv --csv --license YOUR_KEY
