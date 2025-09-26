@@ -8,7 +8,7 @@ email = "jj.bird8900@gmail.com"
 
 [project]
 name = "emailparser"
-version = "0.1.2"
+version = "0.1.3"
 description = "A lightweight Python toolkit to parse .eml files and export to JSON, CSV, and more."
 readme = "README.md"
 requires-python = ">=3.9"

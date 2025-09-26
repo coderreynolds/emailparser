@@ -6,7 +6,7 @@ long_description = (this_dir / "README.md").read_text(encoding="utf-8")
 
 setup(
     name="emailparser",
-    version="0.1.2",
+    version="0.1.3",
     description="Lightweight Python library and CLI tool for parsing .eml files and exporting structured data.",
     long_description=long_description,
     long_description_content_type="text/markdown",

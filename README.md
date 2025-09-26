@@ -204,6 +204,30 @@ Temporary outputs (out.json, out.txt, etc.)
 👉 Use this before creating a new build or publishing to PyPI for a fresh start.
 
 
+Releasing
+
+This project supports both TestPyPI (for safe testing) and full PyPI releases.
+
+Test Release
+
+$ py release_test.py
+
+
+Install and verify:
+
+$ py -m pip install --index-url https://test.pypi.org/simple/ --no-deps emailparser
+$ py -m emailparser --help
+
+Full Release
+
+$ py release.py
+
+
+After publishing, users can install with:
+
+$ pip install emailparser
+
+
 📂 Real-World Workflow: Parse a Folder into JSON + CSV
 import os, json, csv
 from emailparser import parser
