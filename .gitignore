@@ -50,7 +50,7 @@ ENV/
 env.bak/
 venv.bak/
 
-# IDE files
+# IDE/editor files
 .vscode/
 .idea/
 
@@ -58,5 +58,16 @@ venv.bak/
 .DS_Store
 Thumbs.db
 
-# Release archives
-emailparser-*.zip
+# Project-specific ignores
+# Output / debug files
+out.json
+out.txt
+output.json
+structure.txt
+
+# Release artifacts
+/release/
+/emailparser-*.zip
+
+# Compiled test caches
+tests/__pycache__/
